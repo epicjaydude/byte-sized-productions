@@ -1,0 +1,53 @@
+# Grove Friends Privacy Policy
+
+**Grove Friends: Hatch Cute Pets** · Byte Sized Productions
+
+Effective December 30, 2026
+
+Byte Sized Productions makes Grove Friends. Your collection is saved on your device. You can play with statistics sharing turned off. Online features still use a connection to our service provider, Supabase.
+
+## What stays on your device
+
+Grove Friends saves your collection, progress, creature nicknames and preferences locally. It also stores guest session credentials and any reports waiting to be sent. Your guest ID does not restore your collection on another device. Clearing app storage or uninstalling can erase your progress and access to your guest identity.
+
+## When the game goes online
+
+- **Game settings.** The game periodically checks for updates to prices, timers and rewards. Our hosting provider receives connection details such as your IP address and the time of the request, which may appear in service and security logs.
+- **Guest sessions.** Features such as challenges, rankings and feedback can create a guest ID through Supabase. This lets us connect your requests to the same player without asking for an email address or password.
+- **Events and rankings.** We use your selected Grove name, event entries, scores, progress and reward records to run challenges, calculate standings and prevent duplicate rewards. Other players can see your Grove name and score in ranked events. Choose a name that does not identify you. Leaving a daily festival removes your current entry from that board.
+
+## Optional statistics and feedback
+
+Statistics sharing is off by default. If you turn it on, we receive activity linked to your guest ID, including sessions, screens visited, play time, progression, in-game balances, moves, scores and level results. We use these reports and game version details to balance the game and investigate problems.
+
+Go to **Menu → Playtest** to change your choice. Turning sharing off stops new statistics reports and clears unsent statistics. It leaves reports we already received on the server.
+
+Sending feedback is a separate choice. When you tap **Send feedback**, we receive your message, guest ID and build information even if statistics sharing is off. If you are offline, the game can send your queued message after reconnecting. Please leave personal information out of feedback.
+
+## Who handles your information
+
+Byte Sized Productions reviews feedback and reports. We use Supabase for guest authentication, online game features and storage. The game sends requests over HTTPS. Database access rules restrict access to private reports. The current playtest has no advertising SDK or in-app purchases.
+
+If you email us, we receive your email address and anything you include. We use Gmail to respond to support and privacy requests. Our studio website uses GitHub Pages. GitHub logs visitor IP addresses for security. See the [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+## How long we keep information
+
+Local data stays on your device until cleared or replaced. Guest records, Grove names, challenge entries and reward history may stay on the server after an event ends or the app is removed. We keep them to recognise returning players, maintain standings and track rewards. These records have no fixed automatic expiry.
+
+A daily cleanup removes gameplay statistics and in-game feedback from the active database once they are more than 90 days old. We measure this from the time we receive each report. You can request earlier deletion.
+
+We keep support correspondence as needed to resolve requests and document our response. Service logs and backup copies may remain until our providers rotate them under their retention settings.
+
+## Request deletion of your data
+
+To request deletion of your Grove Friends guest identity and related data, or just certain reports, email [bytesizedprod@gmail.com](mailto:bytesizedprod@gmail.com?subject=Grove%20Friends%20data%20deletion). You can also contact us if you no longer have the game.
+
+- Tell us what you want removed. If available, include the **Tester** reference shown in **Menu → Playtest**. Please keep the game installed until we can confirm your request if possible.
+- We may ask you to send a short verification message through the game's feedback screen to confirm that you control the guest session. Never send passwords, sign-in tokens or identity documents. Without access to the session we may be unable to verify which records are yours.
+- After verification, we remove the requested records we can identify from the active database, subject to any legal retention requirements. Deleting your guest identity removes the associated Grove name, reports, entries and reward history. This can affect access to online rewards.
+
+To erase the local collection, clear the app's storage in Android settings. This can permanently erase your progress. Clearing local data alone does not delete records already sent to us. Using online features again can create a new guest identity.
+
+## Questions and changes
+
+For questions, corrections or privacy concerns, including concerns about a child's information, email Byte Sized Productions at [bytesizedprod@gmail.com](mailto:bytesizedprod@gmail.com). We will post changes to the policy and update the effective date.

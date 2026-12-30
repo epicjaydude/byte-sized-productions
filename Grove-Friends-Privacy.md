@@ -24,9 +24,19 @@ Go to **Menu → Playtest** to change your choice. Turning sharing off stops new
 
 Sending feedback is a separate choice. When you tap **Send feedback**, we receive your message, guest ID and build information even if statistics sharing is off. If you are offline, the game can send your queued message after reconnecting. Please leave personal information out of feedback.
 
+## Optional rewarded ads
+
+In Android versions that include Google AdMob, you can choose to watch an ad for the reward shown on screen. Skipping an ad leaves your existing rewards and normal gameplay intact. The game records earned bonuses and their time limits on this device. If you share playtest statistics, those reports can reflect your rewards and balances.
+
+Google’s User Messaging Platform checks which privacy choices apply. Where available, open Menu, then Terms & privacy, then Ad privacy choices to review them. Ad requests can start before you choose to watch, so an ad is ready when you tap. Turning off playtest statistics does not change your ad choices.
+
+Google’s Mobile Ads SDK can collect and share your IP address (which can indicate approximate location), app and ad interactions, diagnostics and device or account identifiers such as the Android advertising ID. Google uses this information for advertising, analytics and fraud prevention. Ad personalization depends on your settings and applicable consent. We do not send your Grove name or guest ID to AdMob.
+
+Google handles its own data under its privacy and retention policies. Our 90-day cleanup covers gameplay statistics and feedback in our database only. See [How Google uses data](https://policies.google.com/technologies/partner-sites) and [Google’s retention policy](https://policies.google.com/technologies/retention).
+
 ## Who handles your information
 
-Byte Sized Productions reviews feedback and reports. We use Supabase for guest authentication, online game features and storage. The game sends requests over HTTPS. Database access rules restrict access to private reports. The current playtest has no advertising SDK or in-app purchases.
+Byte Sized Productions reviews feedback and reports. We use Supabase for guest authentication, online game features and storage. The game sends requests over HTTPS. Database access rules restrict access to private reports.
 
 If you email us, we receive your email address and anything you include. We use Gmail to respond to support and privacy requests. Our studio website uses GitHub Pages. GitHub logs visitor IP addresses for security. See the [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 

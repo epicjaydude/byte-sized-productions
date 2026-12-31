@@ -2,7 +2,7 @@
 
 **Grove Friends: Hatch Cute Pets** · Byte Sized Productions
 
-Effective December 30, 2026
+Effective December 31, 2026
 
 Byte Sized Productions makes Grove Friends. Your collection is saved on your device. You can play with statistics sharing turned off. Online features still use a connection to our service provider, Supabase.
 
@@ -50,13 +50,21 @@ We keep support correspondence as needed to resolve requests and document our re
 
 ## Request deletion of your data
 
-To request deletion of your Grove Friends guest identity and related data, or just certain reports, email [bytesizedprod@gmail.com](mailto:bytesizedprod@gmail.com?subject=Grove%20Friends%20data%20deletion). You can also contact us if you no longer have the game.
+**In the game.** In versions with **Delete my data**, go to **Menu > Terms & privacy > Delete my data** in your main grove. Review the options, then choose **Review deletion** and **Permanently delete**. You can cancel before confirming. If you do not see this option, use email below.
+
+The game uses your current guest session to remove that guest, Grove name, leaderboard entries, challenge progress, online reward history, statistics and feedback from our active database. Unclaimed online rewards may be lost. If the game finds no linked session, it can only clear device data. Contact us for help with an earlier guest.
+
+After successful deletion, the game clears the local guest session, online caches and queued reports and turns off statistics sharing. It keeps your local collection and progress unless you choose to erase the main save. Your separate practice save is unaffected. Close and reopen the game to continue. Online features can create a new guest.
+
+If the game cannot confirm online deletion, sync pauses. Retry from the same device or contact us before clearing storage. In-game deletion does not erase support emails or data Google handles for ads. See the retention information above.
+
+**By email, including without the app.** To request deletion of your Grove Friends guest identity and related data, or just certain reports, email [bytesizedprod@gmail.com](mailto:bytesizedprod@gmail.com?subject=Grove%20Friends%20data%20deletion). You can also contact us if you no longer have the game.
 
 - Tell us what you want removed. If available, include the **Tester** reference shown in **Menu → Playtest**. Please keep the game installed until we can confirm your request if possible.
 - We may ask you to send a short verification message through the game's feedback screen to confirm that you control the guest session. Never send passwords, sign-in tokens or identity documents. Without access to the session we may be unable to verify which records are yours.
 - After verification, we remove the requested records we can identify from the active database, subject to any legal retention requirements. Deleting your guest identity removes the associated Grove name, reports, entries and reward history. This can affect access to online rewards.
 
-To erase the local collection, clear the app's storage in Android settings. This can permanently erase your progress. Clearing local data alone does not delete records already sent to us. Using online features again can create a new guest identity.
+Clearing app storage in Android settings can permanently erase all local saves, including practice progress. It leaves previously submitted records on our servers.
 
 ## Questions and changes
 

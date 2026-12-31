@@ -38,7 +38,7 @@ Google handles its own data under its privacy and retention policies. Our 90-day
 
 Byte Sized Productions reviews feedback and reports. We use Supabase for guest authentication, online game features and storage. The game sends requests over HTTPS. Database access rules restrict access to private reports.
 
-If you email us, we receive your email address and anything you include. We use Gmail to respond to support and privacy requests. Our studio website uses GitHub Pages. GitHub logs visitor IP addresses for security. See the [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+If you email us, we receive your email address and anything you include. We use Gmail to respond to support and privacy requests. We use OpenAI's ChatGPT to help find privacy and deletion requests in our studio inbox. It can process your email address, message and relevant replies to flag requests, track follow-ups and suggest responses for our review. This assistant does not send replies or delete player data. Please leave passwords and other sensitive details out of emails. Our studio website uses GitHub Pages. GitHub logs visitor IP addresses for security. See the [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 ## How long we keep information
 
